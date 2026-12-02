@@ -31,6 +31,12 @@ const run = async (userName, password, userSizeInfoMap, logger) => {
         username: userName,
         password,
         token: new FileTokenStore(`${tokenDir}/${userName}.json`),
+        onQRCodeReady: (qrUrl) => {
+          const user = mask(userName, 3, 7);
+          logger.warn(`账号 ${user} 密码登录失败，请使用天翼云盘 App 扫码登录：${qrUrl}`);
+          push(`天翼云盘扫码登录（${user}）`, `请使用天翼云盘 App 打开以下链接并扫码确认：\n${qrUrl}`);
+        },
+        qrLoginOptions: { timeout: 5 * 60 * 1000 },
       });
       const beforeUserSizeInfo = await cloudClient.getUserSizeInfo();
       userSizeInfoMap.set(userName, {

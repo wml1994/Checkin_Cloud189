@@ -310,10 +310,10 @@ clone-response@^1.0.2:
   dependencies:
     mimic-response "^1.0.0"
 
-cloud189-sdk@^1.0.8:
-  version "1.0.8"
-  resolved "https://registry.yarnpkg.com/cloud189-sdk/-/cloud189-sdk-1.0.8.tgz#175305237ba540fbd549e6087c9e661bc1f8674a"
-  integrity sha512-nGcH6I7I+JYn2zuA+SwaA0MX9Q7AYdiHwTIu37HNaA7AGm1AMsu1/69E9awDLfYrCnIQ93wlIgZcb4sHUBvUSQ==
+cloud189-sdk@^1.0.9:
+  version "1.0.9"
+  resolved "https://registry.yarnpkg.com/cloud189-sdk/-/cloud189-sdk-1.0.9.tgz#daa17aad817d1bd40960569123d13f77578c74a8"
+  integrity sha512-2ISptiXkOnHR/N59BcJCmzyQOA8EpSwNwuutc1KYnbipeUzcYF3VOJYyB6rebJRGpM0/KWaBdfdLeTdvkIbHWw==
   dependencies:
     "@netdrive-sdk/log" "1.0.0"
     got "11.8.2"
